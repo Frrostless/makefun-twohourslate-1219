@@ -1,8 +1,8 @@
-"""Two-hours-late excuse entry, final set v4: elevator politeness trap."""
+"""Two-hours-late excuse entry, final set v5 champion: wrong Dan thumbs-up."""
 
 import os
 
-ENTRY = "Sorry I'm late — I held the elevator for a woman moving 14 boxes; at box nine she promoted me to 'the strong one.'"
+ENTRY = "Sorry I'm late — I texted 'omw' to the wrong Dan, got a thumbs-up, and took it as legally binding permission."
 
 
 def main():
