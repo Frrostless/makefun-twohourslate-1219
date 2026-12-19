@@ -1,8 +1,8 @@
-"""Two-hours-late excuse entry, final set v3: eleven-page letter."""
+"""Two-hours-late excuse entry, final set v4: elevator politeness trap."""
 
 import os
 
-ENTRY = "An elderly man asked me to read one letter; it was 11 pages, and page nine made us both cry."
+ENTRY = "Sorry I'm late — I held the elevator for a woman moving 14 boxes; at box nine she promoted me to 'the strong one.'"
 
 
 def main():
