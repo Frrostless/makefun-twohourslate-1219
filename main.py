@@ -1,8 +1,8 @@
-"""Two-hours-late excuse entry, final set v2: rest-my-eyes sabotage."""
+"""Two-hours-late excuse entry, final set v3: eleven-page letter."""
 
 import os
 
-ENTRY = "I was ready at 7, then sat down to 'rest my eyes' in my work clothes like a man defusing himself."
+ENTRY = "An elderly man asked me to read one letter; it was 11 pages, and page nine made us both cry."
 
 
 def main():
