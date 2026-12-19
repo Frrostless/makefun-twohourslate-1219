@@ -1,8 +1,8 @@
-"""Two-hours-late excuse entry, final set v1: honest confession plus coffee."""
+"""Two-hours-late excuse entry, final set v2: rest-my-eyes sabotage."""
 
 import os
 
-ENTRY = "No excuse: I slept through my own backup plan, and I'm bringing coffee for the whole team."
+ENTRY = "I was ready at 7, then sat down to 'rest my eyes' in my work clothes like a man defusing himself."
 
 
 def main():
